@@ -15,6 +15,8 @@ from PIL import Image
 import tensorflow as tf
 from sklearn import preprocessing
 
+import utils.transport
+import utils.session
 # ============================================================
 # CONFIG — must match the training notebook exactly
 # ============================================================
